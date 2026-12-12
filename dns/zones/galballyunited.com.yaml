@@ -1,7 +1,7 @@
 ---
 # Desired state for galballyunited.com.
 # Currently hosted on Netlify DNS (captured 12 Dec 2026, no MX/TXT records).
-# Points apex + www at GitHub Pages when ready to cut over to Cloudflare.
+# Points apex + www at GitHub Pages (cutover prepared; applied via dns workflow).
 
 '':
   - ttl: 3600
