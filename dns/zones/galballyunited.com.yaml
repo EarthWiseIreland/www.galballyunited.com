@@ -1,0 +1,17 @@
+---
+# Desired state for galballyunited.com.
+# Currently hosted on Netlify DNS (captured 12 Dec 2026, no MX/TXT records).
+# Points apex + www at GitHub Pages when ready to cut over to Cloudflare.
+
+'':
+  - ttl: 3600
+    type: A
+    values:
+      - 185.199.108.153
+      - 185.199.109.153
+      - 185.199.110.153
+      - 185.199.111.153
+www:
+  ttl: 3600
+  type: CNAME
+  value: earthwiseireland.github.io.
